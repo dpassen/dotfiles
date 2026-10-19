@@ -1,9 +1,0 @@
-{
-  "collapseChangelog": true,
-  "defaultModel": "gpt-6.2-sol",
-  "defaultProvider": "openai-codex",
-  "defaultThinkingLevel": "high",
-  "enabledModels": ["openai-codex/gpt-6.2-sol", "openai-codex/gpt-6.3-astra"],
-  "hideThinkingBlock": true,
-  "quietStartup": true
-}
