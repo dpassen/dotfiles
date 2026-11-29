@@ -9,7 +9,7 @@ node = '26.15.1'
 python = '3.15.3'
 rust = { version = '1.101.0', components = 'clippy,rust-analyzer' }
 'cargo:almoxarife' = '1.0.0'
-'cargo:forgelink-cli' = '0.3.13'
+'cargo:forgelink-cli' = '0.3.14'
 'cargo:git-credit-cli' = '0.2.1'
 'cargo:hop-kak' = '0.2.0'
 'github:mrjones2014/jj-gh' = 'jj-gh-v0.3.11'
