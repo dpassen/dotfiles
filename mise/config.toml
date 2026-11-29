@@ -11,5 +11,6 @@ rust = { version = '1.100.1', components = 'clippy,rust-analyzer' }
 'cargo:forgelink-cli' = '0.3.13'
 'cargo:git-credit-cli' = '0.2.1'
 'cargo:hop-kak' = '0.2.0'
+'cargo:https://github.com/anthrofract/majjit' = 'rev:3e66ec95e05d'
 'github:mrjones2014/jj-gh' = 'jj-gh-v0.3.10'
 'github:vimlinuz/mdwatch' = '0.2.9'
