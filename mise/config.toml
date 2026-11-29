@@ -5,12 +5,12 @@ experimental = true
 
 [tools]
 java = 'temurin-21.0.13.1+2.0.LTS'
-node = '26.14.0'
-python = '3.15.2'
+node = '26.15.0'
+python = '3.15.3'
 rust = { version = '1.100.1', components = 'clippy,rust-analyzer' }
 'cargo:forgelink-cli' = '0.3.13'
 'cargo:git-credit-cli' = '0.2.1'
 'cargo:hop-kak' = '0.2.0'
-'cargo:https://github.com/anthrofract/majjit' = 'rev:586d07ae3ce7'
-'github:mrjones2014/jj-gh' = 'jj-gh-v0.3.10'
+'cargo:https://github.com/anthrofract/majjit' = 'rev:7f2bf7bbf20c'
+'github:mrjones2014/jj-gh' = 'jj-gh-v0.3.11'
 'github:vimlinuz/mdwatch' = '0.2.9'
