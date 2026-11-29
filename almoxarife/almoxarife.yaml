@@ -1,0 +1,23 @@
+kak-ansi:
+  location: https://github.com/eraserhd/kak-ansi
+
+  kakoune-jj:
+    location: https://github.com/krobelus/kakoune-jj
+    config: |
+      declare-user-mode jj
+      map global user j ':enter-user-mode jj<ret>' -docstring 'jj'
+      map global jj j ':jj<ret>' -docstring 'default (log)'
+      map global jj d ':jj diff --git<ret>' -docstring 'diff'
+      map global jj s ':jj show --git<space>' -docstring 'show revision'
+      map global jj l ':jj log<ret>' -docstring 'log'
+      map global jj r ':jj rebase<space>' -docstring 'rebase'
+      map global jj q ':jj squash<ret>' -docstring 'squash'
+
+      declare-user-mode jj-bookmark
+      map global jj b ':enter-user-mode jj-bookmark<ret>' -docstring 'bookmark'
+      map global jj-bookmark a ':jj bookmark advance<ret>' -docstring 'advance'
+
+      declare-user-mode jj-git
+      map global jj g ':enter-user-mode jj-git<ret>' -docstring 'git'
+      map global jj-git f ':jj git fetch<ret>' -docstring 'fetch'
+      map global jj-git p ':jj git push<space>' -docstring 'push'

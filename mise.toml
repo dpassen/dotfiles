@@ -1,4 +1,6 @@
 [dotfiles]
+'~/.config/almoxarife.yaml' = 'almoxarife/almoxarife.yaml'
+
 '~/.config/bat/config' = 'bat/config'
 
 '~/.config/emacs/early-init.el' = 'emacs/early-init.el'
