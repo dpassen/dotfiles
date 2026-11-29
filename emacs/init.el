@@ -137,8 +137,10 @@
 
 (use-package embark
   :ensure t
+  :custom (embark-prompter 'embark-completing-read-prompter)
   :bind ("C-." . embark-act)
-  :init (setq prefix-help-command 'embark-prefix-help-command))
+  :init (setq prefix-help-command 'embark-prefix-help-command)
+  :config (remove-hook 'embark-indicators 'embark-mixed-indicator))
 
 (use-package embark-consult
   :ensure t
