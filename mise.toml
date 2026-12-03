@@ -30,6 +30,7 @@
 '~/.config/kak/config/forgelink.kak' = 'kak/config/forgelink.kak'
 '~/.config/kak/config/hop.kak' = 'kak/config/hop.kak'
 '~/.config/kak/config/init.kak' = 'kak/config/init.kak'
+'~/.config/kak/config/rex.kak' = 'kak/config/rex.kak'
 '~/.config/kak/filetypes/init.kak' = 'kak/filetypes/init.kak'
 '~/.config/kak/kakrc' = 'kak/kakrc'
 '~/.config/kak/lsp/basedpyright.toml' = 'kak/lsp/basedpyright.toml'
@@ -40,6 +41,8 @@
 '~/.config/kak/theme/init.kak' = 'kak/theme/init.kak'
 
 '~/.config/mise/config.toml' = 'mise/config.toml'
+
+'~/.config/rex/init.lua' = 'rex/init.lua'
 
 '~/.hushlogin' = 'hushlogin/hushlogin'
 
